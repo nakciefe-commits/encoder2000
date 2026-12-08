@@ -22,7 +22,7 @@ two TCRT5000 sensors and an LDR, wired to a Pico H on the breadboard. The laptop
 | `calibration/last_thresholds.json` | The thresholds we tuned on our disk. The panel sends them to the Pico when it starts. |
 | `assets/` | The ENCODER2000 logo for the header (two colour versions). |
 | `fonts/` | Monocraft, the font the panel uses, with its licence (`OFL-Monocraft.txt`). |
-| `docs/setup.jpg` | A photo of our encoder. |
+| `docs/setup.jpg`, `docs/panel.jpg` | A photo of our encoder and a screenshot of the panel. |
 
 ## The hardware
 
@@ -63,6 +63,8 @@ Other options: `--n 4` (cycles per turn, only used to turn counts into degrees) 
 `--header lacivert` (navy header band instead of purple).
 
 ## What the panel does
+
+![The panel](docs/panel.jpg)
 
 ### Main view
 
