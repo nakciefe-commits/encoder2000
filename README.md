@@ -8,6 +8,11 @@ We did not have a 3D printer, so the encoder is a paper disk that we turn by han
 is a Raspberry Pi Pico H running MicroPython, and the PC side is a Python/Tkinter program we call
 "the panel".
 
+![The makeshift encoder](docs/setup.jpg)
+
+*This panel was designed for this makeshift encoder: a copy-paper box, cardboard, tape and hot glue,
+two TCRT5000 sensors and an LDR, wired to a Pico H on the breadboard. The laptop is running the panel.*
+
 ## What is in this folder
 
 | File | What it is |
@@ -17,6 +22,7 @@ is a Raspberry Pi Pico H running MicroPython, and the PC side is a Python/Tkinte
 | `calibration/last_thresholds.json` | The thresholds we tuned on our disk. The panel sends them to the Pico when it starts. |
 | `assets/` | The ENCODER2000 logo for the header (two colour versions). |
 | `fonts/` | Monocraft, the font the panel uses, with its licence (`OFL-Monocraft.txt`). |
+| `docs/setup.jpg` | A photo of our encoder. |
 
 ## The hardware
 
